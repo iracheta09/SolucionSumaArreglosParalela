@@ -2,6 +2,9 @@
 
 Programa en C++ que realiza la suma paralela de dos arreglos utilizando la librería OpenMP.
 
+Repositorio:
+https://github.com/iracheta09/SolucionSumaArreglosParalela
+
 ## Objetivo
 Demostrar el uso de programación paralela mediante OpenMP para resolver la suma
 elemento a elemento de dos arreglos numéricos, aprovechando múltiples hilos
@@ -40,3 +43,4 @@ Project Properties → C/C++ → Language → OpenMP Support → Yes (/openmp)
 
 ## Autor
 Cesar Iracheta
+
